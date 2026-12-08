@@ -1,0 +1,104 @@
+# LiteDesk OS packages.
+# The build uses "--apt-recommends false" to stay small, so anything that is
+# needed has to be listed here by name.
+
+# Live system (user-setup and sudo create the live user)
+live-boot
+live-config
+live-config-systemd
+user-setup
+sudo
+
+# Firmware
+firmware-linux-free
+firmware-linux-nonfree
+firmware-iwlwifi
+firmware-realtek
+firmware-atheros
+
+# Display server and session plumbing
+xorg
+libgl1-mesa-dri
+dbus-x11
+dbus-user-session
+libpam-systemd
+
+# Desktop
+xfce4
+xfce4-terminal
+xfce4-notifyd
+xfce4-whiskermenu-plugin
+xfce4-pulseaudio-plugin
+xfce4-screenshooter
+mousepad
+lightdm
+lightdm-gtk-greeter
+
+# Look and fonts
+arc-theme
+gnome-themes-extra
+adwaita-icon-theme
+librsvg2-common
+gtk-update-icon-cache
+fonts-open-sans
+fonts-dejavu-core
+fonts-noto-color-emoji
+
+# Sound
+pulseaudio
+pavucontrol
+
+# Network
+network-manager
+network-manager-gnome
+wpasupplicant
+ca-certificates
+curl
+
+# Desktop services
+polkitd
+pkexec
+policykit-1-gnome
+gvfs
+gvfs-daemons
+udisks2
+xdg-user-dirs
+xdg-utils
+libglib2.0-bin
+x11-xserver-utils
+
+# Applications
+chromium
+chromium-sandbox
+flatpak
+bubblewrap
+desktop-file-utils
+shared-mime-info
+p11-kit
+fuse3
+xdg-desktop-portal
+xdg-desktop-portal-gtk
+
+# Installer
+zenity
+parted
+gparted
+rsync
+dosfstools
+e2fsprogs
+
+# GRUB bootloader tools (both BIOS and UEFI)
+grub-common
+grub2-common
+grub-pc-bin
+grub-efi-amd64-bin
+efibootmgr
+os-prober
+
+# Low memory, language and console
+zram-tools
+locales
+tzdata
+keyboard-configuration
+console-setup
+nano
